@@ -3,7 +3,6 @@
 * It handles pagination and formats the release notes, assets, and source code links.
 * It uses the GitHub API to fetch releases and requires Node.js with https module.
 *
-* @file releases.js
 * Usage: node releases.js
 */
 import { mkdir, writeFile } from 'fs/promises'
