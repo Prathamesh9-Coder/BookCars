@@ -2,7 +2,6 @@ import eslint from '@eslint/js'
 import globals from 'globals'
 
 const config = [
-  // Global ignores
   {
     ignores: [
       '__config/',
