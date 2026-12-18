@@ -17,7 +17,7 @@ const config = [
       'packages/',
     ]
   },
-  // Main configuration
+  
   {
     files: ['**/*.js'],
     languageOptions: {
